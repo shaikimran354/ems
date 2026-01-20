@@ -1,0 +1,2 @@
+104, Invalid Entry -> Error: Invalid entry length
+107, Bad Salary, IT, NotANumber -> Error: For input string: "NotANumber"
